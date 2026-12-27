@@ -16,6 +16,6 @@ I am a student. I write replacements for research programs that are expensive, r
 | **[Tracesmith](https://github.com/will21133/tracesmith)** | Numbers from chart images | WebPlotDigitizer |
 | **[Phylo Studio](https://github.com/will21133/phylo-studio)** | Phylogenetic trees | MEGA |
 
-Also: **[Maestro](https://github.com/will21133/maestro)**, which turns scores written by an AI into game music.
+For people who make games: **[Maestro](https://github.com/will21133/maestro)** turns scores written by an AI into game music, and **[Rightsmith](https://github.com/will21133/rightsmith)** checks where the pictures, sounds and fonts come from and what their licences allow.
 
 The statistics are tested against published reference values or R packages; every README says how. If a program gives you a wrong number or gets in your way, please open an issue in its repository, in English or Chinese.
