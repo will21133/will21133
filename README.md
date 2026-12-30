@@ -4,6 +4,10 @@ I am a student. I write replacements for research programs that are expensive, r
 
 **[Website with downloads](https://will21133.github.io)** · [中文](https://will21133.github.io/zh/)
 
+[![My projects as a star system](https://raw.githubusercontent.com/will21133/will21133/orbitdeck-card/orbitdeck.webp)](https://will21133.github.io/orbitdeck/play/?github=will21133)
+
+My projects, drawn anew every day by **[Orbitdeck](https://github.com/will21133/orbitdeck)**, a sci-fi terminal that shows a computer as a star system. [Try it with your own account](https://will21133.github.io/orbitdeck/play/).
+
 | Program | For | Instead of |
 |---|---|---|
 | **[Plotsmith](https://github.com/will21133/plotsmith)** | Scientific figures and curve fitting | Origin, GraphPad Prism |
