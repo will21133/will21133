@@ -1,0 +1,18 @@
+name: Orbitdeck card
+on:
+  schedule:
+    - cron: '37 3 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/orbitdeck.yml']
+permissions:
+  contents: write
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: will21133/orbitdeck/card@card-v1
+        with:
+          world: stars
+          theme: perihelion
+          lang: en
